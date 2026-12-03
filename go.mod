@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/medley instead.
 module github.com/xmidt-org/medley
 
 go 1.26
